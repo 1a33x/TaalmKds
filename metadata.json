@@ -1,0 +1,6 @@
+{
+  "name": "هيا يا صغيري",
+  "description": "تطبيق شامل وممتع لتعلم اللغتين العربية والإنجليزية للأطفال مع ألعاب تعليمية وقصص صوتية وبطاقات تفاعلية ونظام مكافآت — صنع بواسطة 1a33x",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

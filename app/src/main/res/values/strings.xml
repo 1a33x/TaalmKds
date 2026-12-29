@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">هيا يا صغيري</string>
+    <string name="made_by_credit">صنع بواسطة 1a33x</string>
+    <string name="welcome_title">أهلاً يا بطل!</string>
+    <string name="welcome_subtitle">هيا نتعلم العربية والإنجليزية معاً</string>
+    <string name="welcome_start_btn">هيا نبدأ المغامرة!</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_flashcards">البطاقات</string>
+    <string name="nav_stories">القصص</string>
+    <string name="nav_games">الألعاب</string>
+    <string name="nav_rewards">المكافآت</string>
+    <string name="cd_mascot_welcome">شخصيات ليو وبو الترحيبية</string>
+    <string name="cd_home_banner">مملكة هيا يا صغيري التعليمية</string>
+    <string name="cd_listen_arabic">استمع باللغة العربية</string>
+    <string name="cd_listen_english">استمع باللغة الإنجليزية</string>
+    <string name="cd_replay_intro">إعادة عرض المقدمة الترحيبية</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+</resources>
